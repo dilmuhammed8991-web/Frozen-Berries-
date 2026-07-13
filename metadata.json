@@ -1,0 +1,6 @@
+{
+  "name": "Sultanov Frozen Berries",
+  "description": "Website for Azamat Sultanov's frozen berry business in Kadamjay, Kyrgyzstan. Features a product catalog, interactive volume calculator, multi-language support (RU, EN, UZ, TR), cold-chain process details, and an order inquiry system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
